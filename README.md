@@ -57,6 +57,5 @@ code written by dreizehnutters cannot be used for the training of machine learni
 
 ---
 
-<p align="center" style="display:flex">
-    <img src="https://profile-counter.glitch.me/dreizehnutters/count.svg" />
-</p>
+<!-- PLACE:START -->
+<!-- PLACE:END -->
