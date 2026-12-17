@@ -164,7 +164,7 @@ code written by dreizehnutters cannot be used for the training of machine learni
     <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+5,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">⬜</a></td>
     <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+6,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">⬜</a></td>
     <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+7,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">⬜</a></td>
-    <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+8,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">⬜</a></td>
+    <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+8,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">🟦</a></td>
     <td><a href="https://github.com/dreizehnutters/dreizehnutters/issues/new?title=place:+9,8+blue&body=Change+'blue'+in+the+title+to:+red,+orange,+yellow,+green,+blue,+purple,+black,+or+white.+Then+click+Submit!">⬜</a></td>
   </tr>
   <tr>
