@@ -3,7 +3,7 @@ import os
 import re
 import sys
 
-USERNAME = "YOUR_USERNAME"
+USERNAME = "dreizehnutters"
 REPO = f"{USERNAME}/{USERNAME}"
 SIZE = 10
 
