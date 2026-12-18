@@ -57,6 +57,17 @@ code written by dreizehnutters cannot be used for the training of machine learni
 
 ---
 
+| If you want to... | Start with | Stage |
+| :--- | :--- | :--- |
+| Run structured 4-phase internal TCP/UDP/IPv6 discovery & scanning | **[DivideAndScan](https://github.com/dreizehnutters/DivideAndScan)** | Scan & Orchestrate |
+| Run a quick, single-file staged Masscan + Nmap IT/OT sweep (no DB) | **[snmap.sh](https://gist.github.com/dreizehnutters/c235ffeb2b4b8e915908e335738381de)** | Scan (Lightweight) |
+| Losslessly merge multi-pass Nmap XMLs, diff retests, or extract sockets/URLs | **[nex](https://github.com/dreizehnutters/nex)** | Merge · Split · Diff |
+| Turn any Nmap XML into a searchable, zero-dependency offline HTML report | **[NmapView](https://github.com/dreizehnutters/NmapView)** ([Browser Transformer](https://möbius.band/proc/)) | Triage & Report |
+| Turn `testssl.sh` JSON/JSONL into an offline, client-safe compliance report (BSI/Mozilla/PCI) | **[TLSView](https://github.com/dreizehnutters/TLSView)** | Triage & Report |
+| Auto-enumerate web, TLS, SSH (BSI TR-02102-4) & NSE from Nmap XML into JSONL | **[vide](https://github.com/dreizehnutters/vide)** | Follow-up Enum |
+
+---
+
 <!-- PLACE:START -->
 <table>
   <tr>
